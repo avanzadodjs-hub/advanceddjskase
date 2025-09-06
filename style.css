@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+  text-align: center;
+}
+h1, h2 { color: #fff; }
+.hero {
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #ff0077, #00eaff);
+}
+.logo { max-width: 250px; margin-bottom: 20px; }
+.about, .services, .multimedia, .contact, .presskit {
+  padding: 40px 20px;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.service {
+  background: linear-gradient(135deg, #ff6600, #ff0077);
+  padding: 15px;
+  border-radius: 12px;
+}
+.dj-photos img {
+  width: 150px; margin: 10px; border-radius: 12px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.btn {
+  display: inline-block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+.whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+.email { background: linear-gradient(135deg, #ff9900, #ff3300); }
+.instagram { background: linear-gradient(135deg, #feda75, #d62976, #4f5bd5); }
+.facebook { background: linear-gradient(135deg, #1877f2, #0e5a9c); }
+.youtube { background: linear-gradient(135deg, #ff0000, #cc0000); }
+.spotify { background: linear-gradient(135deg, #1db954, #1ed760); }
+.press { background: linear-gradient(135deg, #ff0077, #00eaff); }
+footer { padding: 20px; font-size: 14px; color: #aaa; }
